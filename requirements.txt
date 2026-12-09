@@ -1,0 +1,10 @@
+# Core training, distillation, and evaluation dependencies (verified with Python 3.10+, CUDA 12.1)
+torch>=2.1.1
+torchvision>=0.16.1
+numpy>=1.26.4,<2.0
+pillow>=10.0.0
+tqdm>=4.66.0
+
+# Optional: raw USGS CSMP Data Series 781 GeoTIFF/Shapefile dataset preparation
+# Install via system package manager (e.g., `apt install python3-gdal`) or conda-forge (`conda install -c conda-forge gdal`)
+# GDAL>=3.4.0

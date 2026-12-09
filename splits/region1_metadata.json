@@ -1,0 +1,110 @@
+{
+  "dataset": "A_five_class_candidate",
+  "label_field": "Geology",
+  "classes": [
+    {
+      "id": 0,
+      "source_value": "Tbu / Neogene sedimentary bedrock",
+      "name": "Sediment"
+    },
+    {
+      "id": 1,
+      "source_value": "Qmsd + Qmsc",
+      "name": "Gravel"
+    },
+    {
+      "id": 2,
+      "source_value": "Qms",
+      "name": "Sand"
+    },
+    {
+      "id": 3,
+      "source_value": "Qmsf",
+      "name": "Clay"
+    },
+    {
+      "id": 4,
+      "source_value": "Tbu / Late Tertiary sedimentary bedrock",
+      "name": "Bedrock"
+    }
+  ],
+  "resolution_m": 2,
+  "crs_wkt": "PROJCS[\"WGS_1984_UTM_Zone_10N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32610\"]]",
+  "grid_transform": [
+    683691.3618728658,
+    2.0,
+    0.0,
+    3925244.868035049,
+    0.0,
+    -2.0
+  ],
+  "grid_shape": [
+    17907,
+    9418
+  ],
+  "footprint_lonlat_outer_bbox": [
+    -120.97561947638181,
+    35.13073315452125,
+    -120.77718695855405,
+    35.45015347452173
+  ],
+  "image_area_km2": 245.7149,
+  "label_area_on_grid_km2": 237.261564,
+  "label_and_image_area_km2": 236.418868,
+  "declared_image_nodata": 255.0,
+  "additional_excluded_background": null,
+  "background_pixels_inside_source_labels": null,
+  "tile_size": 128,
+  "full_tile_count": 2643,
+  "partial_tile_count": 1241,
+  "tile_phase_row_col_by_raster": {
+    "Backscatter_OffshoreMorroBay.zip": [
+      63,
+      54
+    ],
+    "Backscatter_OffshorePointBuchon.zip": [
+      62,
+      59
+    ]
+  },
+  "split_seed": 42,
+  "splits": {
+    "train": {
+      "tiles": 2114,
+      "percent_by_id": [
+        7.939,
+        15.54,
+        15.565,
+        45.284,
+        15.672
+      ]
+    },
+    "test": {
+      "tiles": 529,
+      "percent_by_id": [
+        6.49,
+        16.104,
+        13.258,
+        50.326,
+        13.822
+      ]
+    }
+  },
+  "input_sha256": {
+    "data/raw/morro_bay/Backscatter_OffshoreMorroBay.zip": "f406cae1b19b3195d89f09ed1d2a190509a073cb07039dea337a7c6d98ab5914",
+    "data/raw/point_buchon/Backscatter_OffshorePointBuchon.zip": "d4861b6e617984a248a96953367d8f13c5cb14bd69ac236e711d24b771c048ae",
+    "data/raw/morro_bay/CMECS_OffshoreMorroBay.zip": "578669ecf289ceff22460e5d6b23e3c474ef59117d79aaf6490a4f35839a703b",
+    "data/raw/point_buchon/CMECS_OffshorePointBuchon.zip": "d7365bf5434ec49bc56dd5a87c49fe9f4c3413479dead10e3e6a7ca67c37e51a"
+  },
+  "usgs_geology_by_id": [
+    "Qms",
+    "Qmsd",
+    "Qmsc",
+    "Qmsf",
+    "Tbu",
+    "Qmp",
+    "Qas",
+    "Tbu / Neogene sedimentary bedrock"
+  ],
+  "label_mapping_status": "Five-class inference checked against Figure 6 examples"
+}

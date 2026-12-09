@@ -1,0 +1,105 @@
+{
+  "dataset": "C_fort_ross_bodega_head",
+  "source": "USGS DS 781 OffshoreFortRoss + OffshoreBodegaHead (Northern California, geographically disjoint from Area A/B)",
+  "label_field": "MapUnitAbb (FortRoss) / Type (BodegaHead)",
+  "classes": [
+    {
+      "id": 0,
+      "source_value": "Qmsl",
+      "name": "Landslide"
+    },
+    {
+      "id": 1,
+      "source_value": "Qmsd + Qmsc",
+      "name": "Gravel"
+    },
+    {
+      "id": 2,
+      "source_value": "Qms",
+      "name": "Sand"
+    },
+    {
+      "id": 3,
+      "source_value": "Qmsf",
+      "name": "Clay"
+    },
+    {
+      "id": 4,
+      "source_value": "Kg + Kfs + TKfs + Tgr + Tsm + fsr + gs",
+      "name": "Bedrock"
+    }
+  ],
+  "usgs_geology_by_id": [
+    "Qmsl",
+    "Qmsd",
+    "Qmsc",
+    "Qms",
+    "Qmsf",
+    "Kg",
+    "Kfs",
+    "TKfs",
+    "Tgr",
+    "Tsm",
+    "fsr",
+    "gs"
+  ],
+  "resolution_m": 2.0,
+  "crs_wkt": "PROJCS[\"WGS 84 / UTM zone 10N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32610\"]]",
+  "grid_transform": [
+    473300.0000001694,
+    2.0,
+    0.0,
+    4267580.000111762,
+    0.0,
+    -2.0
+  ],
+  "grid_shape": [
+    16901,
+    14675
+  ],
+  "footprint_lonlat_outer_bbox": [
+    -123.30639735710336,
+    38.2516434206452,
+    -122.9713568228908,
+    38.54700874408802
+  ],
+  "image_area_km2": 250.626808,
+  "label_area_on_grid_km2": 261.03096,
+  "label_and_image_area_km2": 246.397036,
+  "tile_size": 128,
+  "full_tile_count": 3061,
+  "partial_tile_count": 956,
+  "split_seed": 42,
+  "splits": {
+    "train": {
+      "tiles": 2449,
+      "percent_by_id": [
+        5.281,
+        5.667,
+        31.085,
+        40.627,
+        17.34
+      ]
+    },
+    "test": {
+      "tiles": 612,
+      "percent_by_id": [
+        5.498,
+        6.862,
+        32.903,
+        36.698,
+        18.039
+      ]
+    }
+  },
+  "input_sha256": {
+    "data/raw/fort_ross/BackscatterA_8101_OffshoreFortRoss.zip": "000392c0b5ae3cf241bad989269c8746e42c2d8b19e856bc1cfef84797a4eb3b",
+    "data/raw/fort_ross/BackscatterB_7125_OffshoreFortRoss.zip": "68d2c8c3010a3e32a77e4748771ec1e295cab3df31bf561511f533703f401730",
+    "data/raw/fort_ross/BackscatterC_Swath_OffshoreFortRoss.zip": "b758040480099641eb21754742412bb2d9bf694c13baf1529ebf70131a3f6406",
+    "data/raw/bodega_head/BackscatterA_8101_OffshoreBodegaHead.zip": "c545ebb87298d8ff5f392643fa592fb4d61cf9060a48851e6f7f5d57e16a2d62",
+    "data/raw/bodega_head/BackscatterB_7125_OffshoreBodegaHead.zip": "bba23d904f49595de094ea9266359fdead2d1a8c1c9e6b682498dbc79a913f86",
+    "data/raw/bodega_head/BackscatterC_Swath_OffshoreBodegaHead.zip": "55b19633a6de3783bc054fe1506055e711c6dbc37e5e69044bc9ba527f539fc6",
+    "data/raw/fort_ross/Geology_OffshoreFortRoss.zip": "496b955878ebc8a3e12bf106f5267e2eb5fcec5a8d487e44ba1fd027d0a463e2",
+    "data/raw/bodega_head/Geology_OffshoreBodegaHead.zip": "7bef556d295b886f449fba8669df7029ff6f9525303be1f85a46a6b7cac23f04"
+  }
+}

@@ -1,0 +1,38 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets, runs, binary rasters & model weights
+data/
+runs/
+third_party/
+*.tif
+*.tiff
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.zip
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Logs, temporary & OS files
+*.log
+*.bak
+.DS_Store
+Thumbs.db
